@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayn Medical Hospital</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="text-primary">ZAYN</span>
+                <span class="text-white">MEDICAL</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon text-white"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#doctors">Our Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#news">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a href="#appointment" class="btn btn-primary">Appointment</a>
+                    </li>
+                </ul>
+                <!-- Mobile menu items -->
+                <div class="w-100 mt-3 d-lg-none">
+                    <a href="#appointment" class="btn btn-primary w-100" data-lang="appointment-btn">Make Appointment</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="display-4 mb-6 glow">
+                        <span class="text-green">Advanced Medical</span> Care For A Healthier Future
+                    </h1>
+                    <p class="lead mb-8">
+                        We leverage cutting-edge technology and expert medical knowledge to provide exceptional healthcare services that prioritize patient well-being and outcomes.
+                    </p>
+                    <div class="d-flex flex-col sm:flex-row flex-wrap gap-4 justify-center sm:justify-start">
+                        <a href="#appointment" class="btn btn-primary btn-lg">Book Appointment</a>
+                        <a href="#services" class="btn btn-outline-primary btn-lg">Explore Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 stat-item fade-in">
+                    <span class="stat-number" data-target="15">0</span>
+                    <div class="stat-label" data-lang="stats-years">Years Experience</div>
+                </div>
+                <div class="col-md-3 stat-item fade-in">
+                    <span class="stat-number" data-target="50">0</span>
+                    <div class="stat-label" data-lang="stats-doctors">Expert Doctors</div>
+                </div>
+                <div class="col-md-3 stat-item fade-in">
+                    <span class="stat-number" data-target="10000">0</span>
+                    <div class="stat-label" data-lang="stats-patients">Happy Patients</div>
+                </div>
+                <div class="col-md-3 stat-item fade-in">
+                    <span class="stat-number" data-target="24">0</span>
+                    <div class="stat-label" data-lang="stats-hours">24/7 Services</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-15">
+        <div class="container">
+            <div class="mb-10 fade-in">
+                <h2 class="section-title display-5">Advanced Medical Services</h2>
+                <p class="text-light-text">We offer cutting-edge medical solutions powered by advanced technology and expert care.</p>
+            </div>
+            <div class="nvidia-grid">
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold" data-lang="service-1">Precision Cardiology</h3>
+                    <p class="flex-grow-1" data-lang="service-1-desc">Advanced diagnosis and treatment of heart conditions using state-of-the-art technology and expert cardiologists.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold">Neuroscience Excellence</h3>
+                    <p class="flex-grow-1">Comprehensive care for brain and nervous system disorders with advanced imaging and minimally invasive procedures.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold">Genomic Medicine</h3>
+                    <p class="flex-grow-1">Personalized treatment plans based on genetic analysis for more effective and targeted medical interventions.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold" data-lang="service-4">Robotic Surgery</h3>
+                    <p class="flex-grow-1" data-lang="service-4-desc">Minimally invasive surgical procedures with robotic assistance for precision, faster recovery, and better outcomes.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold">Advanced Imaging</h3>
+                    <p class="flex-grow-1">State-of-the-art diagnostic imaging services including MRI, CT, PET scans, and 3D visualization technology.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card p-6 fade-in">
+                    <div class="icon rounded-full w-16 h-16 flex items-center justify-center mb-5 text-3xl">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="h4 mb-4 text-xl font-bold" data-lang="service-6">AI-Powered Diagnostics</h3>
+                    <p class="flex-grow-1" data-lang="service-6-desc">Artificial intelligence algorithms that enhance diagnostic accuracy and help detect diseases at earlier stages.</p>
+                    <div class="mt-4">
+                        <a href="#" class="card-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Updates Section -->
+    <section id="news" class="news-section py-15">
+        <div class="container">
+            <div class="mb-10 fade-in">
+                <h2 class="section-title display-5">Latest Medical News</h2>
+                <p class="text-light-text">Stay informed about the latest advancements in healthcare and hospital updates.</p>
+            </div>
+            <div class="nvidia-grid">
+                <div class="news-card fade-in">
+                    <img src="https://p26-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/a891d2b249c543869047363881716025~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=8a2w4z9H5gF7e3r2t1y6u8i0p" alt="Medical Innovation">
+                    <div class="card-body">
+                        <h3 class="card-title">Zayn Medical Unveils Advanced AI Diagnostic System</h3>
+                        <p class="card-text">Our new AI-powered diagnostic system is revolutionizing patient care by providing faster and more accurate diagnoses.</p>
+                        <a href="#" class="card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/6a666633942243089f863647c2245045~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=9s7d2f1g8h3j6k5l4q0p" alt="Doctor Team">
+                    <div class="card-body">
+                        <h3 class="card-title">Leading Cardiologist Joins Our Expert Team</h3>
+                        <p class="card-text">Dr. Sarah Johnson, a renowned cardiologist, has joined our team to lead our new cardiac care initiative.</p>
+                        <a href="#" class="card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/d12f0034887f4736a59289816214595b~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=2w9e5r7t1y3u8i4s6d0f" alt="Patient Care">
+                    <div class="card-body">
+                        <h3 class="card-title">New Robotic Surgery Center Now Open</h3>
+                        <p class="card-text">Our state-of-the-art robotic surgery center is now operational, offering minimally invasive procedures with faster recovery times.</p>
+                        <a href="#" class="card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a href="#" class="btn btn-outline-primary" data-lang="view-all-news">View All News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-15">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-8 mb-lg-0 fade-in">
+                    <img src="https://p26-doubao-search-sign.byteimg.com/labis/fb04d2d44e58192ee8793b7e69bbdb5d~tplv-be4g95zd3a-image.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=uDhaxkWWEofdtMM0k7sv4qNqd6Y%3D" alt="About Zayn Medical Hospital" class="w-100 h-auto">
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <h2 class="section-title display-5" data-lang="about-title">About Zayn Medical Hospital</h2>
+                    <p class="mb-6" data-lang="about-text-1">
+                        Founded in 2009, Zayn Medical Hospital has been at the forefront of medical innovation, combining cutting-edge technology with compassionate patient care.
+                    </p>
+                    <p class="mb-6" data-lang="about-text-2">
+                        Our mission is to provide exceptional healthcare services that prioritize patient well-being, using the latest advancements in medical technology and research.
+                    </p>
+                    <div class="nvidia-grid mb-8">
+                        <div class="text-center p-4">
+                            <div class="text-green text-3xl font-bold mb-2">50+</div>
+                            <div class="text-light-text" data-lang="about-experts">Medical Experts</div>
+                        </div>
+                        <div class="text-center p-4">
+                            <div class="text-green text-3xl font-bold mb-2">20+</div>
+                            <div class="text-light-text" data-lang="about-specialties">Specialties</div>
+                        </div>
+                        <div class="text-center p-4">
+                            <div class="text-green text-3xl font-bold mb-2">15K+</div>
+                            <div class="text-light-text" data-lang="about-treatments">Treatments Yearly</div>
+                        </div>
+                    </div>
+                    <a href="#services" class="btn btn-primary" data-lang="about-learn-more">Learn More About Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="py-15">
+        <div class="container">
+            <div class="mb-10 fade-in">
+                <h2 class="section-title display-5" data-lang="doctors-title">Our Expert Team</h2>
+                <p class="text-light-text" data-lang="doctors-subtitle">Meet our team of highly skilled medical professionals dedicated to your health.</p>
+            </div>
+            <div class="nvidia-grid">
+                <div class="doctor-card p-6 text-center fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/6a666633942243089f863647c2245045~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=9s7d2f1g8h3j6k5l4q0p" alt="Dr. Sarah Johnson" class="w-48 h-48 object-cover rounded-full mx-auto mb-4">
+                    <h3 class="h4 mb-2 font-bold" data-lang="doctor-1-name">Dr. Sarah Johnson</h3>
+                    <p class="text-green mb-4" data-lang="doctor-1-specialty">Cardiologist</p>
+                    <p class="mb-4" data-lang="doctor-1-desc">Leading expert in cardiovascular diseases with 15+ years of experience in advanced cardiac care.</p>
+                    <div class="d-flex justify-center gap-3">
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-card p-6 text-center fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/0b7a1176f002425b8012700a00844026~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=5d8f2g7h3j9k1l6q4p" alt="Dr. Michael Chen" class="w-48 h-48 object-cover rounded-full mx-auto mb-4">
+                    <h3 class="h4 mb-2 font-bold" data-lang="doctor-2-name">Dr. Michael Chen</h3>
+                    <p class="text-green mb-4" data-lang="doctor-2-specialty">Neurosurgeon</p>
+                    <p class="mb-4" data-lang="doctor-2-desc">Specialized in minimally invasive brain surgeries and advanced neurological treatments.</p>
+                    <div class="d-flex justify-center gap-3">
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-card p-6 text-center fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/d12f0034887f4736a59289816214595b~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=2w9e5r7t1y3u8i4s6d0f" alt="Dr. Emily Rodriguez" class="w-48 h-48 object-cover rounded-full mx-auto mb-4">
+                    <h3 class="h4 mb-2 font-bold" data-lang="doctor-3-name">Dr. Emily Rodriguez</h3>
+                    <p class="text-green mb-4" data-lang="doctor-3-specialty">Oncologist</p>
+                    <p class="mb-4" data-lang="doctor-3-desc">Expert in personalized cancer treatments and innovative oncology research.</p>
+                    <div class="d-flex justify-center gap-3">
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="doctor-card p-6 text-center fade-in">
+                    <img src="https://p3-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/73a1c31119f341129206352236649043~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=1q9w8e7r2t6y5u3i4s0d" alt="Dr. David Kim" class="w-48 h-48 object-cover rounded-full mx-auto mb-4">
+                    <h3 class="h4 mb-2 font-bold" data-lang="doctor-4-name">Dr. David Kim</h3>
+                    <p class="text-green mb-4" data-lang="doctor-4-specialty">Orthopedic Surgeon</p>
+                    <p class="mb-4" data-lang="doctor-4-desc">Specialized in robotic-assisted orthopedic surgeries and sports medicine.</p>
+                    <div class="d-flex justify-center gap-3">
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-15">
+        <div class="container">
+            <div class="mb-10 fade-in">
+                <h2 class="section-title display-5" data-lang="testimonials-title">Patient Stories</h2>
+                <p class="text-light-text" data-lang="testimonials-subtitle">Hear from our patients about their experiences at Zayn Medical Hospital.</p>
+            </div>
+            <div class="nvidia-grid">
+                <div class="testimonial-card p-6 fade-in">
+                    <div class="mb-4">
+                        <div class="text-green mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="italic mb-4" data-lang="testimonial-1-text">
+                            "The care I received at Zayn Medical Hospital was exceptional. Dr. Johnson and her team were incredibly professional and caring throughout my treatment."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-black font-bold text-xl mr-4">
+                                J
+                            </div>
+                            <div>
+                                <h4 class="font-bold" data-lang="testimonial-1-name">John Smith</h4>
+                                <p class="text-sm text-light-text" data-lang="testimonial-1-treatment">Cardiac Patient</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card p-6 fade-in">
+                    <div class="mb-4">
+                        <div class="text-green mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="italic mb-4" data-lang="testimonial-2-text">
+                            "The robotic surgery performed by Dr. Chen was life-changing. My recovery was much faster than expected, and the results are excellent."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-black font-bold text-xl mr-4">
+                                L
+                            </div>
+                            <div>
+                                <h4 class="font-bold" data-lang="testimonial-2-name">Lisa Wang</h4>
+                                <p class="text-sm text-light-text" data-lang="testimonial-2-treatment">Neurosurgery Patient</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card p-6 fade-in">
+                    <div class="mb-4">
+                        <div class="text-green mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="italic mb-4" data-lang="testimonial-3-text">
+                            "The personalized care and attention I received made all the difference. The staff truly goes above and beyond for their patients."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-black font-bold text-xl mr-4">
+                                M
+                            </div>
+                            <div>
+                                <h4 class="font-bold" data-lang="testimonial-3-name">Michael Brown</h4>
+                                <p class="text-sm text-light-text" data-lang="testimonial-3-treatment">Oncology Patient</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="py-15">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-8 mb-lg-0 fade-in">
+                    <h2 class="section-title display-5" data-lang="appointment-title">Book Your Appointment</h2>
+                    <p class="mb-6" data-lang="appointment-text">
+                        Schedule a consultation with our expert medical team. We offer flexible appointment times to accommodate your busy schedule.
+                    </p>
+                    <form id="appointmentForm">
+                        <div class="mb-4">
+                            <input type="text" class="form-control" placeholder="Your Name" data-lang-placeholder="name" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" class="form-control" placeholder="Your Email" data-lang-placeholder="email" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="tel" class="form-control" placeholder="Your Phone" data-lang-placeholder="phone" required>
+                        </div>
+                        <div class="mb-4">
+                            <select class="form-select" data-lang-placeholder="department" required>
+                                <option value="" disabled selected data-lang="select-department">Select Department</option>
+                                <option value="cardiology" data-lang="cardiology">Cardiology</option>
+                                <option value="neurology" data-lang="neurology">Neurology</option>
+                                <option value="oncology" data-lang="oncology">Oncology</option>
+                                <option value="orthopedics" data-lang="orthopedics">Orthopedics</option>
+                                <option value="general" data-lang="general-medicine">General Medicine</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" data-lang-placeholder="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100" data-lang="submit-appointment">Submit Appointment</button>
+                    </form>
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <div class="bg-gradient-to-br from-nvidia-dark-gray to-nvidia-medium-gray p-8 rounded-lg h-full">
+                        <h3 class="text-2xl font-bold mb-6" data-lang="contact-info">Contact Information</h3>
+                        <div class="mb-6">
+                            <div class="flex items-start mb-4">
+                                <div class="icon rounded-full w-10 h-10 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1" data-lang="address">Address</h4>
+                                    <p class="text-light-text" data-lang="address-details">123 Medical Avenue, Healthcare City, New York, NY 10001</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start mb-4">
+                                <div class="icon rounded-full w-10 h-10 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1" data-lang="phone">Phone</h4>
+                                    <p class="text-light-text">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start mb-4">
+                                <div class="icon rounded-full w-10 h-10 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1" data-lang="email">Email</h4>
+                                    <p class="text-light-text">info@zaynmedical.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="icon rounded-full w-10 h-10 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1" data-lang="hours">Opening Hours</h4>
+                                    <p class="text-light-text" data-lang="hours-details">Monday - Friday: 8:00 AM - 8:00 PM</p>
+                                    <p class="text-light-text" data-lang="hours-weekend">Saturday - Sunday: 9:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-bold mb-4" data-lang="follow-us">Follow Us</h4>
+                            <div class="d-flex gap-4">
+                                <a href="#" class="w-10 h-10 bg-nvidia-medium-gray rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-nvidia-medium-gray rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-nvidia-medium-gray rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-nvidia-medium-gray rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-10">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-8 mb-lg-0">
+                    <h3 class="text-2xl font-bold mb-4">
+                        <span class="text-green">ZAYN</span>
+                        <span class="text-white">MEDICAL</span>
+                    </h3>
+                    <p class="mb-4" data-lang="footer-about">
+                        Providing advanced medical care with compassion and expertise since 2009.
+                    </p>
+                    <div class="d-flex gap-4">
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-light-text hover:text-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-8 mb-lg-0">
+                    <h4 class="text-lg font-bold mb-4" data-lang="quick-links">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-green transition-colors" data-lang="home">Home</a></li>
+                        <li><a href="#about" class="hover:text-green transition-colors" data-lang="about-us">About Us</a></li>
+                        <li><a href="#services" class="hover:text-green transition-colors" data-lang="services">Services</a></li>
+                        <li><a href="#doctors" class="hover:text-green transition-colors" data-lang="doctors">Our Doctors</a></li>
+                        <li><a href="#news" class="hover:text-green transition-colors" data-lang="news">News</a></li>
+                        <li><a href="#contact" class="hover:text-green transition-colors" data-lang="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-8 mb-lg-0">
+                    <h4 class="text-lg font-bold mb-4" data-lang="services">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="cardiology">Cardiology</a></li>
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="neurology">Neurology</a></li>
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="oncology">Oncology</a></li>
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="orthopedics">Orthopedics</a></li>
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="pediatrics">Pediatrics</a></li>
+                        <li><a href="#" class="hover:text-green transition-colors" data-lang="emergency">Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-lg font-bold mb-4" data-lang="newsletter">Newsletter</h4>
+                    <p class="mb-4" data-lang="newsletter-text">
+                        Subscribe to our newsletter for the latest medical updates and health tips.
+                    </p>
+                    <form class="mb-4">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email" data-lang-placeholder="email" required>
+                            <button type="submit" class="btn btn-green">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <p class="text-sm text-light-text" data-lang="newsletter-privacy">
+                        We respect your privacy. Your information is safe with us.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-10 pt-6 text-center">
+                <p class="text-light-text" data-lang="copyright">
+                    &copy; 2025 Zayn Medical Hospital. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Script -->
+     <script src="script.js"></script>
+</body>
+</html>

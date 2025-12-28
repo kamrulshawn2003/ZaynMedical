@@ -1,0 +1,769 @@
+ :root {
+            --nvidia-black: #000000;
+            --nvidia-dark-gray: #1a1a1a;
+            --nvidia-medium-gray: #333333;
+            --nvidia-light-gray: #666666;
+            --nvidia-green: #76b900;
+            --nvidia-green-hover: #8fe600;
+            --nvidia-white: #ffffff;
+            --nvidia-light-text: #cccccc;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--nvidia-black);
+            color: var(--nvidia-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* NVIDIA-style navigation */
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.95) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .navbar-brand {
+            font-weight: 800;
+            font-size: clamp(1.25rem, 4vw, 1.75rem);
+            letter-spacing: -0.5px;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-brand .text-primary {
+            color: var(--nvidia-green) !important;
+        }
+        
+        .nav-link {
+            color: var(--nvidia-white) !important;
+            font-weight: 500;
+            position: relative;
+            transition: all 0.3s ease;
+            margin: 0 0.25rem;
+            padding: 0.5rem 0.75rem !important;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--nvidia-green) !important;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--nvidia-green);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        
+        /* NVIDIA-style buttons */
+        .btn-primary, .btn-outline-primary {
+            background-color: transparent;
+            border: 2px solid var(--nvidia-green);
+            color: var(--nvidia-green);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: clamp(0.6rem, 2vw, 0.75rem) clamp(1.2rem, 4vw, 1.5rem);
+            transition: all 0.3s ease;
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+            font-size: clamp(0.875rem, 2vw, 1rem);
+        }
+        
+        .btn-primary::before, .btn-outline-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(118, 185, 0, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .btn-primary:hover::before, .btn-outline-primary:hover::before {
+            left: 100%;
+        }
+        
+        .btn-primary:hover, .btn-outline-primary:hover {
+            background-color: var(--nvidia-green);
+            color: var(--nvidia-black);
+            border-color: var(--nvidia-green);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(118, 185, 0, 0.4);
+        }
+        
+        .btn-light {
+            background-color: var(--nvidia-white);
+            color: var(--nvidia-black);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.75rem 1.5rem;
+            transition: all 0.3s ease;
+            border-radius: 4px;
+            border: none;
+        }
+        
+        .btn-light:hover {
+            background-color: var(--nvidia-green);
+            color: var(--nvidia-black);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(118, 185, 0, 0.4);
+        }
+        
+        /* Hero section - NVIDIA style */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://p26-doubao-search-sign.byteimg.com/tos-cn-i-blm3f6vysv/a891d2b249c543869047363881716025~tplv-blm3f6vysv-resize-l:1024:1024.jpeg?rk3s=542c0f93&x-expires=1781840398&x-signature=8a2w4z9H5gF7e3r2t1y6u8i0p') no-repeat center center;
+            background-size: cover;
+            background-attachment: scroll;
+            color: var(--nvidia-white);
+            padding: clamp(150px, 40vh, 200px) 0 clamp(50px, 20vh, 100px);
+            position: relative;
+            overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(118, 185, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite alternate;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 0.3; }
+            100% { opacity: 0.6; }
+        }
+        
+        .hero-section h1 {
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 2;
+            animation: slideInLeft 1s ease-out;
+        }
+        
+        .hero-section p {
+            font-size: 1.25rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            position: relative;
+            z-index: 2;
+            animation: slideInLeft 1s ease-out 0.2s both;
+        }
+        
+        .hero-section .btn {
+            animation: slideInLeft 1s ease-out 0.4s both;
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        /* Section styling */
+        section {
+            background-color: var(--nvidia-black);
+            position: relative;
+        }
+        
+        section:nth-child(odd) {
+            background-color: var(--nvidia-dark-gray);
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--nvidia-white);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background-color: var(--nvidia-green);
+        }
+        
+        /* NVIDIA-style cards */
+        .service-card, .doctor-card, .testimonial-card, .news-card {
+            background: linear-gradient(135deg, var(--nvidia-dark-gray) 0%, var(--nvidia-medium-gray) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            transition: all 0.4s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .service-card::before, .doctor-card::before, .testimonial-card::before, .news-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 0%, rgba(118, 185, 0, 0.1) 50%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .service-card:hover, .doctor-card:hover, .testimonial-card:hover, .news-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            border-color: var(--nvidia-green);
+        }
+        
+        .service-card:hover::before, .doctor-card:hover::before, .testimonial-card:hover::before, .news-card:hover::before {
+            opacity: 1;
+        }
+        
+        .service-card .icon, .doctor-card .icon, .testimonial-card .icon {
+            background-color: var(--nvidia-green);
+            color: var(--nvidia-black);
+            font-weight: bold;
+            font-size: clamp(1.25rem, 4vw, 1.5rem);
+            width: clamp(4rem, 12vw, 5rem);
+            height: clamp(4rem, 12vw, 5rem);
+        }
+        
+        /* Form elements */
+        .form-control, .form-select {
+            background-color: var(--nvidia-medium-gray);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--nvidia-white);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            padding: 0.75rem 1rem;
+            font-size: clamp(0.875rem, 2vw, 1rem);
+        }
+        
+        .form-control:focus, .form-select:focus {
+            background-color: var(--nvidia-medium-gray);
+            border-color: var(--nvidia-green);
+            color: var(--nvidia-white);
+            box-shadow: 0 0 0 3px rgba(118, 185, 0, 0.25);
+        }
+        
+        .form-control::placeholder {
+            color: var(--nvidia-light-text);
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: var(--nvidia-black);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer a {
+            color: var(--nvidia-light-text);
+            transition: color 0.3s ease;
+        }
+        
+        .footer a:hover {
+            color: var(--nvidia-green);
+        }
+        
+        /* Language selector */
+        .language-selector {
+            position: relative;
+        }
+        
+        .language-dropdown {
+            background-color: var(--nvidia-dark-gray);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border-radius: 4px;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 0.5rem;
+            min-width: 200px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .language-selector:hover .language-dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .language-dropdown a {
+            color: var(--nvidia-white);
+            transition: all 0.3s ease;
+            display: block;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+        }
+        
+        .language-dropdown a:hover {
+            background-color: var(--nvidia-green);
+            color: var(--nvidia-black);
+        }
+        
+        /* Enhanced responsive design */
+        @media (max-width: 1200px) {
+            .container {
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+            }
+            
+            .stat-item::after {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .navbar-expand-lg {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .btn-primary, .btn-outline-primary {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.9rem;
+            }
+            
+            .stat-item {
+                padding: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: clamp(120px, 35vh, 150px) 0 clamp(40px, 15vh, 50px);
+                text-align: center;
+                background-attachment: scroll;
+            }
+            
+            .section-title::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .navbar-collapse {
+                background-color: var(--nvidia-dark-gray);
+                border-radius: 8px;
+                padding: 1rem;
+                margin-top: 0.5rem;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .nav-link::after {
+                display: none;
+            }
+            
+            .nav-link {
+                margin: 0.25rem 0;
+                padding: 0.75rem 1rem !important;
+                border-radius: 4px;
+            }
+            
+            .nav-link:hover, .nav-link.active {
+                background-color: rgba(118, 185, 0, 0.1);
+            }
+            
+            .language-dropdown {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                margin-top: 0;
+                display: none;
+                border-radius: 4px;
+            }
+            
+            .language-selector.show .language-dropdown {
+                display: block;
+            }
+            
+            .btn-primary, .btn-outline-primary {
+                width: 100%;
+                margin-bottom: 0.5rem;
+            }
+            
+            .service-card, .doctor-card, .testimonial-card, .news-card {
+                padding: 1.5rem;
+            }
+            
+            .stat-item {
+                margin-bottom: 2rem;
+            }
+            
+            .stat-item:last-child {
+                margin-bottom: 0;
+            }
+            
+            .back-to-top {
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+                bottom: 1rem;
+                right: 1rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .py-15 {
+                padding-top: clamp(3rem, 12vh, 6rem);
+                padding-bottom: clamp(3rem, 12vh, 6rem);
+            }
+            
+            .section-title {
+                font-size: clamp(1.5rem, 8vw, 2.5rem);
+                text-align: center;
+            }
+            
+            .hero-section h1 {
+                font-size: clamp(1.75rem, 10vw, 3rem);
+            }
+            
+            .hero-section p {
+                font-size: clamp(1rem, 4vw, 1.25rem);
+            }
+            
+            .news-card img {
+                height: 180px;
+            }
+            
+            .doctor-card img {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .navbar-brand {
+                font-size: 1.5rem;
+            }
+            
+            .loading-spinner {
+                width: 50px;
+                height: 50px;
+            }
+        }
+        
+        /* Typography */
+        h1, .display-4, .display-5 {
+            font-size: clamp(2rem, 6vw, 4rem);
+            font-weight: 800;
+        }
+        
+        h2 {
+            font-size: clamp(1.75rem, 5vw, 3rem);
+            font-weight: 700;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 2rem);
+            font-weight: 600;
+        }
+        
+        p, .lead {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--nvidia-light-text);
+        }
+        
+        /* Spacing */
+        .py-15 {
+            padding-top: clamp(4rem, 15vh, 10rem);
+            padding-bottom: clamp(4rem, 15vh, 10rem);
+        }
+        
+        .mb-10 {
+            margin-bottom: clamp(3rem, 10vh, 6rem);
+        }
+        
+        .mb-6 {
+            margin-bottom: clamp(2rem, 6vh, 4rem);
+        }
+        
+        /* Image styling */
+        img {
+            border-radius: 8px;
+            transition: transform 0.4s ease;
+        }
+        
+        img:hover {
+            transform: scale(1.02);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--nvidia-dark-gray);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--nvidia-green);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--nvidia-green-hover);
+        }
+        
+        /* Animation classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* NVIDIA-style grid layout */
+        .nvidia-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: clamp(1rem, 3vw, 2rem);
+        }
+        
+        /* Highlight text */
+        .text-green {
+            color: var(--nvidia-green);
+        }
+        
+        /* Glowing effect */
+        .glow {
+            text-shadow: 0 0 10px rgba(118, 185, 0, 0.5);
+        }
+        
+        /* News section */
+        .news-section {
+            background-color: var(--nvidia-black);
+        }
+        
+        .news-card {
+            overflow: hidden;
+        }
+        
+        .news-card img {
+            width: 100%;
+            height: clamp(180px, 40vw, 250px);
+            object-fit: cover;
+            border-radius: 0;
+        }
+        
+        .news-card .card-body {
+            padding: 1.5rem;
+        }
+        
+        .news-card .card-title {
+            color: var(--nvidia-white);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .news-card .card-text {
+            color: var(--nvidia-light-text);
+            margin-bottom: 1.5rem;
+        }
+        
+        .news-card .card-link {
+            color: var(--nvidia-green);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+        }
+        
+        .news-card .card-link:hover {
+            color: var(--nvidia-green-hover);
+            transform: translateX(5px);
+        }
+        
+        .news-card .card-link i {
+            margin-left: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .news-card .card-link:hover i {
+            transform: translateX(3px);
+        }
+        
+        /* Stats section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--nvidia-dark-gray) 0%, var(--nvidia-black) 100%);
+            padding: 5rem 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: clamp(1.5rem, 5vw, 2rem);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-item::after {
+            content: '';
+            position: absolute;
+            top: 20%;
+            right: 0;
+            width: 1px;
+            height: 60%;
+            background: linear-gradient(to bottom, transparent, var(--nvidia-green), transparent);
+        }
+        
+        .stat-item:last-child::after {
+            display: none;
+        }
+        
+        .stat-number {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 800;
+            color: var(--nvidia-green);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .stat-label {
+            color: var(--nvidia-light-text);
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Mobile menu */
+        .mobile-menu-btn {
+            background: none;
+            border: none;
+            color: var(--nvidia-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+        
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: var(--nvidia-green);
+            color: var(--nvidia-black);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+            box-shadow: 0 5px 15px rgba(118, 185, 0, 0.4);
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--nvidia-green-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(118, 185, 0, 0.6);
+        }
+        
+        /* Loading animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--nvidia-black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .loading-spinner {
+            width: 60px;
+            height: 60px;
+            border: 3px solid var(--nvidia-dark-gray);
+            border-top: 3px solid var(--nvidia-green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
